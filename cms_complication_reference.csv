@@ -1,0 +1,33 @@
+Procedure,Age_Group,Complication_Rate,Readmission_Rate,Avg_LOS,Top_Complication
+Abdominal Surgery,35-49,8,5,3.2,Infection
+Abdominal Surgery,50-64,12,7,4.1,Infection
+Abdominal Surgery,65-79,18,11,5.3,Respiratory
+Abdominal Surgery,80+,26,16,6.8,Cardiac
+Hip Replacement,35-49,4,2,2.1,DVT
+Hip Replacement,50-64,6,3,2.8,DVT
+Hip Replacement,65-79,10,6,3.5,DVT
+Hip Replacement,80+,15,10,4.2,Fall
+Cardiac Bypass,35-49,6,8,5.5,Arrhythmia
+Cardiac Bypass,50-64,11,12,6.8,Arrhythmia
+Cardiac Bypass,65-79,18,16,7.9,Respiratory
+Cardiac Bypass,80+,28,22,9.1,Respiratory
+Knee Replacement,35-49,3,1,1.8,Infection
+Knee Replacement,50-64,5,2,2.2,Infection
+Knee Replacement,65-79,8,4,2.9,Infection
+Knee Replacement,80+,12,7,3.6,Fall
+Coronary Angioplasty,35-49,2,3,1.2,Arrhythmia
+Coronary Angioplasty,50-64,4,5,1.5,Arrhythmia
+Coronary Angioplasty,65-79,7,8,1.8,Arrhythmia
+Coronary Angioplasty,80+,12,14,2.3,Respiratory
+Cholecystectomy,35-49,5,3,1.1,Bile Duct Injury
+Cholecystectomy,50-64,8,5,1.4,Infection
+Cholecystectomy,65-79,12,8,2.1,Infection
+Cholecystectomy,80+,18,12,3.2,Respiratory
+Colectomy,35-49,9,6,3.8,Infection
+Colectomy,50-64,14,9,4.5,Infection
+Colectomy,65-79,20,13,5.8,Anastomotic Leak
+Colectomy,80+,28,19,7.2,Respiratory
+Hysterectomy,35-49,4,2,1.9,Infection
+Hysterectomy,50-64,6,3,2.3,Infection
+Hysterectomy,65-79,9,5,3.1,Infection
+Hysterectomy,80+,14,9,4.2,Cardiac

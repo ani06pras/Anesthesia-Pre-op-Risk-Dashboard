@@ -1,0 +1,151 @@
+PatientID,Age,BMI,Comorbidities,Medications,Procedure,ASA_Classification,Prior_Complications,Est_Duration_Minutes,Admission_Date
+P001,75,20.7,"COPD, Prior MI",Lisinopril,Prostatectomy,1,None,46,2026-06-23
+P002,40,23.2,"Prior MI, Diabetes",Sertraline,Colectomy,2,None,172,2026-07-05
+P003,83,37.3,"Chronic Kidney Disease, Obesity, Cardiac Arrhythmia",Amoxicillin,Hip Replacement,1,Infection,206,2025-09-02
+P004,51,37.4,"Sleep Apnea, Liver Disease",None,Colectomy,1,None,351,2025-08-26
+P005,58,31.9,"Hypertension, Diabetes",Warfarin,Hip Replacement,2,None,224,2026-02-16
+P006,64,33.3,"Cardiac Arrhythmia, Chronic Kidney Disease","Aspirin, Warfarin",Hip Replacement,4,None,303,2026-03-05
+P007,45,29.1,Liver Disease,None,Cholecystectomy,1,None,46,2026-01-28
+P008,60,24.4,Prior MI,"Amoxicillin, Aspirin",Hysterectomy,2,None,359,2025-11-16
+P009,44,24.4,None,Metoprolol,Colectomy,4,None,142,2026-04-29
+P010,67,29.8,None,None,Cardiac Bypass,1,None,246,2025-09-06
+P011,39,27.2,Liver Disease,Sertraline,Abdominal Surgery,1,None,304,2026-02-22
+P012,84,33.4,None,Albuterol,Cardiac Bypass,3,Nausea/Vomiting,398,2026-02-24
+P013,67,36.3,None,Sertraline,Carotid Endarterectomy,2,Hypotension,112,2025-10-05
+P014,84,40.1,None,Omeprazole,Abdominal Surgery,1,None,187,2026-03-08
+P015,38,23.8,None,None,Hysterectomy,1,None,302,2026-05-05
+P016,43,33.8,"Cardiac Arrhythmia, Obesity","Aspirin, Sertraline, Metoprolol",Coronary Angioplasty,2,None,362,2025-12-29
+P017,63,39.6,"Hypertension, COPD, Liver Disease",None,Cholecystectomy,1,None,147,2025-09-10
+P018,49,18.2,"Diabetes, COPD",None,Abdominal Surgery,2,Cardiac Arrhythmia,172,2025-07-31
+P019,66,23.1,Prior MI,"Omeprazole, Aspirin",Hysterectomy,2,Respiratory Issues,367,2025-11-30
+P020,57,28.2,Diabetes,"Lisinopril, Metformin",Colectomy,2,None,85,2026-03-03
+P021,47,22.6,Cardiac Arrhythmia,Atorvastatin,Coronary Angioplasty,3,None,68,2025-11-24
+P022,70,20.3,None,None,Knee Replacement,1,None,276,2026-03-21
+P023,60,39.7,Coronary Artery Disease,None,Colectomy,2,None,262,2026-02-12
+P024,62,34.7,"Cardiac Arrhythmia, COPD, Obesity",Metformin,Carotid Endarterectomy,3,Infection,59,2026-06-13
+P025,72,29.4,Diabetes,"Lisinopril, Atorvastatin",Hip Replacement,4,Hypotension,150,2025-12-14
+P026,42,40.6,"COPD, Diabetes",None,Colectomy,4,None,191,2026-02-25
+P027,48,34.1,COPD,Albuterol,Cardiac Bypass,2,None,414,2026-06-01
+P028,35,29.0,None,None,Prostatectomy,2,None,97,2026-01-11
+P029,39,39.1,Obesity,None,Hysterectomy,3,None,343,2025-08-08
+P030,68,18.2,"Hypertension, Cardiac Arrhythmia","Lisinopril, Metoprolol",Prostatectomy,1,DVT,137,2026-01-14
+P031,48,34.5,Liver Disease,Warfarin,Abdominal Surgery,1,None,171,2026-06-16
+P032,35,26.0,None,Atorvastatin,Hysterectomy,3,None,317,2026-07-04
+P033,42,19.8,"Cardiac Arrhythmia, Liver Disease",None,Cholecystectomy,4,None,250,2026-05-04
+P034,37,25.4,None,Aspirin,Knee Replacement,1,None,316,2025-12-12
+P035,74,36.0,Cardiac Arrhythmia,None,Colectomy,1,Infection,240,2025-07-31
+P036,82,37.5,"Cardiac Arrhythmia, Hypertension","Metformin, Omeprazole, Aspirin",Knee Replacement,3,Hypotension,146,2026-03-16
+P037,36,33.8,Chronic Kidney Disease,Lisinopril,Coronary Angioplasty,2,None,234,2025-07-26
+P038,69,25.9,None,None,Coronary Angioplasty,1,None,165,2026-06-19
+P039,41,32.3,Chronic Kidney Disease,Metoprolol,Prostatectomy,1,None,325,2026-04-02
+P040,51,19.1,Diabetes,"Sertraline, Aspirin",Cholecystectomy,2,Nausea/Vomiting,199,2025-08-23
+P041,55,33.9,None,Sertraline,Coronary Angioplasty,2,None,386,2026-02-07
+P042,70,21.1,"Coronary Artery Disease, Cardiac Arrhythmia, Obesity","Sertraline, Metformin, Warfarin",Coronary Angioplasty,2,None,326,2025-09-01
+P043,76,25.7,"Sleep Apnea, COPD, Prior MI",Lisinopril,Coronary Angioplasty,3,None,347,2026-01-18
+P044,40,37.6,None,Aspirin,Knee Replacement,1,Cardiac Arrhythmia,273,2025-08-30
+P045,84,19.7,"Prior MI, COPD, Coronary Artery Disease","Albuterol, Aspirin, Atorvastatin",Abdominal Surgery,1,None,142,2026-04-09
+P046,79,30.4,None,None,Hip Replacement,3,Bleeding,371,2025-10-10
+P047,70,32.3,"Prior MI, Liver Disease, Coronary Artery Disease","Omeprazole, Atorvastatin, Metoprolol, Aspirin",Coronary Angioplasty,2,None,171,2025-10-15
+P048,66,33.0,"Sleep Apnea, Hypertension","Aspirin, Warfarin",Cholecystectomy,2,None,71,2026-04-29
+P049,44,23.6,"Cardiac Arrhythmia, COPD",None,Colectomy,2,None,268,2025-12-08
+P050,38,23.0,Coronary Artery Disease,"Metformin, Albuterol",Hysterectomy,1,None,182,2025-12-21
+P051,61,30.9,Sleep Apnea,None,Coronary Angioplasty,2,None,229,2026-01-17
+P052,77,34.3,"Cardiac Arrhythmia, Sleep Apnea, Prior MI","Sertraline, Metformin, Albuterol, Warfarin",Carotid Endarterectomy,1,Bleeding,99,2025-11-14
+P053,46,19.2,Chronic Kidney Disease,None,Hysterectomy,2,None,224,2026-02-16
+P054,83,40.8,"Obesity, Hypertension, Sleep Apnea",None,Prostatectomy,1,None,209,2026-03-16
+P055,76,19.6,None,None,Knee Replacement,2,None,348,2026-04-21
+P056,50,21.0,"Hypertension, COPD","Warfarin, Amoxicillin, Atorvastatin",Carotid Endarterectomy,4,None,397,2026-05-11
+P057,84,37.7,"Hypertension, Diabetes","Metoprolol, Albuterol",Colectomy,2,Nausea/Vomiting,351,2026-03-06
+P058,41,34.7,Prior MI,None,Carotid Endarterectomy,1,None,249,2025-08-04
+P059,58,19.7,"Chronic Kidney Disease, Diabetes","Omeprazole, Lisinopril, Albuterol",Cholecystectomy,3,None,252,2026-04-09
+P060,81,30.5,"Prior MI, Liver Disease","Omeprazole, Albuterol, Warfarin",Cholecystectomy,2,None,74,2026-02-16
+P061,63,23.9,"Prior MI, Coronary Artery Disease, Chronic Kidney Disease",None,Hysterectomy,2,Cardiac Arrhythmia,211,2026-02-26
+P062,56,24.7,"Obesity, Liver Disease",None,Prostatectomy,2,Nausea/Vomiting,238,2025-10-31
+P063,70,36.2,"Sleep Apnea, Prior MI, Diabetes",None,Coronary Angioplasty,2,None,154,2026-02-02
+P064,77,32.0,"Liver Disease, Prior MI, Chronic Kidney Disease","Sertraline, Amoxicillin, Metoprolol",Hysterectomy,2,Cardiac Arrhythmia,91,2026-04-01
+P065,55,20.9,"Cardiac Arrhythmia, COPD",Omeprazole,Coronary Angioplasty,4,None,298,2025-09-06
+P066,53,41.5,None,Aspirin,Cholecystectomy,1,None,392,2025-10-08
+P067,43,24.6,None,Atorvastatin,Hysterectomy,1,None,323,2026-02-13
+P068,65,29.5,"Cardiac Arrhythmia, Diabetes","Omeprazole, Lisinopril",Hip Replacement,2,None,325,2025-08-20
+P069,78,19.3,Prior MI,Lisinopril,Knee Replacement,1,None,243,2025-09-01
+P070,73,37.0,Liver Disease,Omeprazole,Hysterectomy,2,None,249,2026-02-02
+P071,71,32.9,None,None,Knee Replacement,2,None,110,2026-03-08
+P072,46,31.2,None,None,Colectomy,3,None,270,2026-02-09
+P073,37,23.6,Sleep Apnea,None,Knee Replacement,2,None,350,2025-09-10
+P074,77,37.3,Coronary Artery Disease,None,Prostatectomy,2,None,166,2026-04-27
+P075,39,19.4,Prior MI,"Metoprolol, Warfarin",Hysterectomy,1,None,185,2025-07-15
+P076,60,40.6,"Sleep Apnea, Hypertension, Diabetes","Amoxicillin, Warfarin, Metformin",Hip Replacement,2,None,324,2025-09-11
+P077,36,42.0,Prior MI,None,Cardiac Bypass,3,None,256,2026-02-16
+P078,46,41.9,Sleep Apnea,None,Hysterectomy,2,None,194,2025-07-30
+P079,41,38.6,Coronary Artery Disease,"Omeprazole, Warfarin",Colectomy,3,Respiratory Issues,191,2026-03-01
+P080,55,20.8,Liver Disease,None,Prostatectomy,3,None,126,2025-10-16
+P081,58,32.9,Sleep Apnea,None,Knee Replacement,2,None,177,2025-11-26
+P082,79,29.6,None,None,Cardiac Bypass,2,None,312,2025-12-12
+P083,40,23.4,None,Lisinopril,Cardiac Bypass,3,None,179,2025-10-21
+P084,80,24.6,"Sleep Apnea, COPD, Prior MI","Atorvastatin, Albuterol, Aspirin, Warfarin",Prostatectomy,1,None,171,2025-12-08
+P085,56,40.4,"Obesity, Diabetes","Warfarin, Omeprazole",Cardiac Bypass,3,None,206,2026-01-19
+P086,70,36.3,"Sleep Apnea, Chronic Kidney Disease, COPD",Metoprolol,Colectomy,2,None,240,2026-06-16
+P087,55,35.9,"Coronary Artery Disease, Prior MI",Omeprazole,Abdominal Surgery,1,None,332,2026-01-20
+P088,41,39.0,Hypertension,"Omeprazole, Metformin",Cardiac Bypass,2,None,109,2026-05-31
+P089,65,36.8,"Chronic Kidney Disease, Coronary Artery Disease",None,Cholecystectomy,3,None,192,2025-08-22
+P090,80,39.3,"Liver Disease, Diabetes, Hypertension",Warfarin,Knee Replacement,1,None,80,2025-08-18
+P091,80,38.9,"Cardiac Arrhythmia, Obesity, Diabetes",None,Cholecystectomy,1,Infection,250,2026-04-25
+P092,50,30.7,"Cardiac Arrhythmia, Prior MI",Lisinopril,Carotid Endarterectomy,2,None,153,2025-10-27
+P093,72,21.4,"Obesity, Sleep Apnea, Prior MI",None,Hysterectomy,2,None,110,2026-06-01
+P094,63,40.7,"Coronary Artery Disease, Obesity","Warfarin, Aspirin, Albuterol",Hysterectomy,1,DVT,213,2025-09-17
+P095,53,41.8,Diabetes,"Albuterol, Warfarin",Abdominal Surgery,4,None,411,2026-06-13
+P096,73,35.9,"COPD, Chronic Kidney Disease",Aspirin,Carotid Endarterectomy,2,None,399,2025-08-05
+P097,78,38.1,None,None,Coronary Angioplasty,3,Infection,404,2026-05-02
+P098,40,39.8,Coronary Artery Disease,None,Knee Replacement,1,None,217,2025-10-10
+P099,67,39.9,Obesity,Warfarin,Cholecystectomy,1,None,68,2026-04-27
+P100,83,41.2,"Liver Disease, Chronic Kidney Disease, Hypertension","Metformin, Warfarin, Lisinopril",Hysterectomy,2,None,374,2026-02-24
+P101,72,27.1,"Hypertension, COPD","Metformin, Sertraline, Amoxicillin",Carotid Endarterectomy,2,None,355,2025-11-13
+P102,79,25.3,"Hypertension, Cardiac Arrhythmia, Diabetes",None,Coronary Angioplasty,3,Cardiac Arrhythmia,305,2026-04-30
+P103,59,28.9,"Liver Disease, Coronary Artery Disease",Albuterol,Hip Replacement,3,None,173,2026-06-22
+P104,79,26.9,"Sleep Apnea, COPD, Chronic Kidney Disease",None,Cholecystectomy,3,None,360,2026-01-06
+P105,38,27.6,None,None,Hysterectomy,1,None,358,2025-08-15
+P106,73,41.3,None,Aspirin,Cardiac Bypass,4,Hypotension,313,2026-03-24
+P107,72,23.2,Chronic Kidney Disease,None,Carotid Endarterectomy,1,Cardiac Arrhythmia,96,2025-10-05
+P108,51,37.2,None,None,Cardiac Bypass,1,None,151,2025-09-10
+P109,55,18.4,Diabetes,None,Colectomy,3,Respiratory Issues,273,2025-11-21
+P110,84,26.7,"Hypertension, Sleep Apnea, COPD, Obesity",None,Prostatectomy,2,None,45,2026-06-07
+P111,65,38.3,"Hypertension, Sleep Apnea, Liver Disease",None,Hip Replacement,2,None,63,2026-05-05
+P112,52,33.0,"Liver Disease, Chronic Kidney Disease","Metoprolol, Sertraline, Warfarin",Hysterectomy,3,None,80,2025-07-14
+P113,42,38.5,"Liver Disease, COPD","Omeprazole, Aspirin, Albuterol",Cholecystectomy,3,None,403,2026-05-21
+P114,55,28.2,"Obesity, Chronic Kidney Disease",Omeprazole,Hip Replacement,1,None,77,2025-11-29
+P115,41,35.9,Cardiac Arrhythmia,"Metformin, Sertraline",Prostatectomy,2,None,240,2026-01-08
+P116,77,40.6,"Diabetes, Obesity, Liver Disease","Lisinopril, Sertraline",Knee Replacement,1,None,144,2026-05-14
+P117,57,38.3,Hypertension,Metoprolol,Knee Replacement,2,None,348,2025-08-28
+P118,78,33.4,None,Metformin,Cardiac Bypass,2,None,188,2026-01-16
+P119,57,18.1,None,Lisinopril,Cardiac Bypass,1,DVT,140,2025-12-28
+P120,61,28.9,Chronic Kidney Disease,Amoxicillin,Carotid Endarterectomy,4,Respiratory Issues,109,2026-04-19
+P121,83,32.8,None,Omeprazole,Colectomy,3,None,242,2026-02-19
+P122,48,36.1,None,Albuterol,Hip Replacement,2,None,333,2025-11-01
+P123,68,34.0,None,None,Colectomy,4,Cardiac Arrhythmia,184,2026-03-22
+P124,84,21.3,"Obesity, Chronic Kidney Disease",None,Abdominal Surgery,3,None,119,2026-05-03
+P125,59,30.8,None,Lisinopril,Colectomy,1,None,265,2026-05-30
+P126,55,31.8,"Coronary Artery Disease, Prior MI","Lisinopril, Albuterol",Abdominal Surgery,2,DVT,265,2025-07-20
+P127,58,20.1,None,None,Colectomy,4,None,70,2025-12-18
+P128,54,35.9,None,Atorvastatin,Hip Replacement,3,None,301,2025-10-20
+P129,47,39.7,Chronic Kidney Disease,"Atorvastatin, Aspirin",Hip Replacement,1,None,118,2025-09-03
+P130,44,36.2,"Hypertension, Cardiac Arrhythmia","Omeprazole, Metoprolol, Amoxicillin",Cholecystectomy,1,None,270,2025-11-24
+P131,75,25.3,"Prior MI, Diabetes","Sertraline, Lisinopril",Coronary Angioplasty,3,None,59,2026-01-01
+P132,53,19.8,None,Omeprazole,Carotid Endarterectomy,3,None,408,2026-06-17
+P133,63,39.8,Chronic Kidney Disease,"Omeprazole, Sertraline",Cardiac Bypass,1,None,205,2025-07-08
+P134,40,30.1,None,None,Knee Replacement,3,None,298,2025-10-14
+P135,74,21.8,"Obesity, Coronary Artery Disease","Amoxicillin, Metformin, Metoprolol",Hip Replacement,2,Nausea/Vomiting,227,2026-02-13
+P136,51,35.4,"Prior MI, Cardiac Arrhythmia","Lisinopril, Atorvastatin",Cholecystectomy,2,None,387,2025-08-03
+P137,60,21.1,None,Sertraline,Colectomy,2,None,373,2025-07-14
+P138,82,41.9,"Hypertension, Coronary Artery Disease, Chronic Kidney Disease, Diabetes","Warfarin, Atorvastatin",Knee Replacement,2,None,278,2026-04-01
+P139,49,42.0,None,None,Coronary Angioplasty,1,None,306,2025-10-12
+P140,37,33.9,None,Atorvastatin,Cardiac Bypass,1,None,349,2026-04-15
+P141,81,28.5,"Chronic Kidney Disease, COPD, Sleep Apnea","Warfarin, Omeprazole, Aspirin, Metoprolol",Knee Replacement,2,None,270,2026-03-31
+P142,58,34.3,"Sleep Apnea, Prior MI","Albuterol, Sertraline",Prostatectomy,2,None,132,2025-09-02
+P143,43,39.0,None,Amoxicillin,Prostatectomy,1,None,294,2026-05-06
+P144,53,20.0,None,Omeprazole,Prostatectomy,1,None,76,2026-03-17
+P145,63,39.2,None,Metformin,Colectomy,3,None,227,2026-05-28
+P146,58,23.4,Hypertension,"Amoxicillin, Atorvastatin",Cardiac Bypass,1,Hypotension,271,2025-07-17
+P147,43,36.2,Sleep Apnea,"Metformin, Lisinopril",Abdominal Surgery,2,None,106,2025-10-01
+P148,81,32.6,"Hypertension, Obesity, COPD","Lisinopril, Metformin",Knee Replacement,2,None,348,2025-11-16
+P149,39,20.7,Prior MI,"Metformin, Sertraline",Carotid Endarterectomy,2,None,179,2025-12-01
+P150,35,32.8,None,Atorvastatin,Hip Replacement,3,None,64,2025-10-12
